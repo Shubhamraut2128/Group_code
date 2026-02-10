@@ -1,0 +1,1430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gleam - Premium Detergent Products | Sankalp Group Of Industries</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0066CC;
+            --secondary: #00A3E0;
+            --accent: #FFB800;
+            --dark: #1a1a2e;
+            --light: #f8f9fa;
+            --white: #ffffff;
+            --gradient: linear-gradient(135deg, #0066CC 0%, #00A3E0 100%);
+            --shadow: 0 10px 40px rgba(0, 102, 204, 0.15);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--dark);
+            background: var(--white);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+       nav {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 1.2rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    position: relative;
+    cursor: pointer;
+}
+
+/* MAIN LOGO TEXT */
+.logo-main {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.1rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, #0d47a1, #1976d2, #42a5f5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -1px;
+    transition: letter-spacing 0.3s ease;
+}
+
+/* SUB LOGO TEXT */
+.logo-sub {
+    font-size: 0.7rem;
+    color: #666;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+/* DECORATIVE UNDERLINE */
+.logo::after {
+    content: '';
+    width: 45%;
+    height: 3px;
+    background: linear-gradient(135deg, #1976d2, #42a5f5);
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+/* LOGO HOVER */
+.logo:hover::after {
+    width: 100%;
+}
+
+.logo:hover .logo-main {
+    letter-spacing: 1px;
+}
+
+/* NAV LINKS */
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--dark);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+/* LINK UNDERLINE */
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--gradient);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            min-height: 90vh;
+            background: linear-gradient(135deg, #e3f2fd 0%, #f3e5f5 100%);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            padding: 4rem 2rem;
+        }
+
+        .hero:before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(0, 163, 224, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 20s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(-50px, -50px) scale(1.1); }
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 4rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: var(--dark);
+        }
+
+        .hero-text .highlight {
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: block;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            color: #555;
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--gradient);
+            color: var(--white);
+            box-shadow: 0 8px 25px rgba(0, 102, 204, 0.3);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(0, 102, 204, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .hero-visual {
+    width: 100%;
+    /* max-width: 500px; */
+    height: 500px;
+    /* background: var(--gradient); */
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* box-shadow: 0 30px 60px rgba(0, 102, 204, 0.3); */
+    position: relative;
+    animation: heroFloat 6s ease-in-out infinite;
+    transition: transform 0.5s ease;
+    overflow: hidden; /* IMPORTANT for image */
+}
+
+/* Image styling */
+.hero-visual img {
+    width: 90%;
+    height: auto;
+    object-fit: contain;
+    z-index: 2;
+    transition: transform 0.4s ease;
+}
+
+/* Floating animation */
+@keyframes heroFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-20px) rotate(2deg);
+    }
+}
+
+/* Watermark text behind image */
+.hero-visual::after {
+    content: 'GLEAM';
+    font-family: 'Montserrat', sans-serif;
+    font-size: 5rem;
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.15);
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Hover effect */
+.hero-visual:hover {
+    transform: rotate(5deg) scale(1.05);
+}
+
+.hero-visual:hover img {
+    transform: scale(1.08);
+}
+
+        /* Particles */
+        .particles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: rgba(0, 163, 224, 0.3);
+            border-radius: 50%;
+            animation: particleFloat 15s infinite;
+        }
+
+        @keyframes particleFloat {
+            0% {
+                transform: translateY(100vh) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% {
+                transform: translateY(-100vh) translateX(100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .particle:nth-child(1) { left: 10%; animation-delay: 0s; }
+        .particle:nth-child(2) { left: 20%; animation-delay: 2s; width: 8px; height: 8px; }
+        .particle:nth-child(3) { left: 30%; animation-delay: 4s; }
+        .particle:nth-child(4) { left: 40%; animation-delay: 1s; width: 12px; height: 12px; }
+        .particle:nth-child(5) { left: 50%; animation-delay: 3s; }
+        .particle:nth-child(6) { left: 60%; animation-delay: 5s; width: 6px; height: 6px; }
+        .particle:nth-child(7) { left: 70%; animation-delay: 2.5s; }
+        .particle:nth-child(8) { left: 80%; animation-delay: 4.5s; width: 9px; height: 9px; }
+        .particle:nth-child(9) { left: 90%; animation-delay: 1.5s; }
+
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 8px 25px rgba(0, 102, 204, 0.3);
+            }
+            50% {
+                box-shadow: 0 8px 35px rgba(0, 102, 204, 0.5);
+            }
+        }
+
+        /* Features Section */
+        .features {
+            padding: 6rem 2rem;
+            background: var(--white);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            padding: 2.5rem;
+            background: var(--light);
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow);
+            border-color: var(--secondary);
+        }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--gradient);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--white);
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+
+        .feature-card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Products Section */
+.products {
+    padding: 6rem 2rem;
+    background: linear-gradient(180deg, var(--white) 0%, var(--light) 100%);
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.product-card {
+    background: var(--white);
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s ease;
+    position: relative;
+}
+
+.product-card:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 20px 50px rgba(0, 102, 204, 0.2);
+}
+
+/* IMAGE CONTAINER */
+.product-image {
+    /* height: 300px; */
+    background: var(--gradient);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* PRODUCT IMAGE */
+.product-image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    z-index: 2;
+    transition: transform 0.4s ease;
+}
+
+/* IMAGE HOVER EFFECT */
+.product-card:hover .product-image img {
+    transform: scale(1.1);
+}
+
+/* WATERMARK TEXT */
+.product-image::after {
+    content: attr(data-name);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 4rem;
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.25);
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* BADGE */
+.product-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: var(--accent);
+    color: var(--dark);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    z-index: 3;
+    transition: transform 0.2s ease;
+}
+
+/* BOUNCE ANIMATION */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-20px); }
+    60% { transform: translateY(-10px); }
+}
+
+.bounce-animation {
+    animation: bounce 2s infinite;
+}
+
+/* PRODUCT INFO */
+.product-info {
+    padding: 2rem;
+}
+
+.product-info h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--dark);
+}
+
+.product-info p {
+    color: #666;
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+}
+
+.product-features {
+    list-style: none;
+    margin-bottom: 1.5rem;
+}
+
+.product-features li {
+    padding: 0.5rem 0;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.product-features li::before {
+    content: '✓';
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+        /* Shine Effect */
+        .shine {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .shine::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s;
+            z-index: 1;
+        }
+
+        .shine:hover::before {
+            left: 100%;
+        }
+
+       /* About Section */
+.about {
+    padding: 6rem 2rem;
+    background: var(--white);
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+/* Text */
+.about-text h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--dark);
+}
+
+.about-text p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+/* Stats */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 1.5rem;
+    background: var(--light);
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+}
+
+.stat-number {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+    font-weight: 800;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.stat-label {
+    color: #666;
+    font-weight: 500;
+    margin-top: 0.5rem;
+}
+
+/* Image Container */
+.about-visual {
+    height: 500px;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0, 102, 204, 0.25);
+    transition: transform 0.5s ease;
+    position: relative;
+}
+
+/* Image */
+.about-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+/* Hover Effect */
+.about-visual:hover {
+    transform: scale(1.05);
+}
+
+/* Branding Overlay (optional) */
+.about-visual::after {
+    /* content: 'SANKALP'; */
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.75);
+    letter-spacing: 2px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .about-visual {
+        height: 380px;
+    }
+}
+/* ===== Scroll Reveal Base ===== */
+.scroll-reveal-left,
+.scroll-reveal-right,
+.scroll-reveal-scale {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.9s ease;
+}
+
+/* Left */
+.scroll-reveal-left.reveal {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Right */
+.scroll-reveal-right {
+    transform: translateX(60px);
+}
+.scroll-reveal-right.reveal {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Scale */
+.scroll-reveal-scale {
+    transform: scale(0.85);
+}
+.scroll-reveal-scale.reveal {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Image Hover Animation */
+.about-visual:hover img {
+    transform: scale(1.1);
+    transition: transform 0.6s ease;
+}
+
+/* Stats Hover Glow */
+.stat-item:hover {
+    box-shadow: 0 15px 40px rgba(0, 102, 204, 0.25);
+}
+        /* Contact Section */
+        .contact {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, #e3f2fd 0%, #f3e5f5 100%);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .contact-info h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--dark);
+        }
+
+        .contact-info p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: var(--white);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.3rem;
+        }
+
+        .contact-item-text h4 {
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 0.3rem;
+        }
+
+        .contact-item-text p {
+            color: #666;
+            margin: 0;
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 25px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            transition: transform 0.2s ease;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: var(--gradient);
+            color: var(--white);
+            border: none;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0, 102, 204, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: var(--white);
+            padding: 4rem 2rem 2rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.8;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: var(--secondary);
+        }
+
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* Scroll Reveal Animations */
+        .scroll-reveal,
+        .scroll-reveal-left,
+        .scroll-reveal-right,
+        .scroll-reveal-scale {
+            opacity: 0;
+            transition: all 0.8s ease-out;
+        }
+
+        .scroll-reveal {
+            transform: translateY(50px);
+        }
+
+        .scroll-reveal-left {
+            transform: translateX(-50px);
+        }
+
+        .scroll-reveal-right {
+            transform: translateX(50px);
+        }
+
+        .scroll-reveal-scale {
+            transform: scale(0.9);
+        }
+
+        .scroll-reveal.active,
+        .scroll-reveal-left.active,
+        .scroll-reveal-right.active,
+        .scroll-reveal-scale.active {
+            opacity: 1;
+            transform: translate(0) scale(1);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .nav-links {
+                gap: 1.5rem;
+            }
+
+            .hero-content,
+            .about-content,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 640px) {
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 1rem;
+            }
+
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <div class="logo-main">Sankalp</div>
+                <div class="logo-sub">Group of Industries</div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text scroll-reveal-left">
+                <h1>
+                    Pure Cleaning
+                    <span class="highlight">Brilliant Results</span>
+                </h1>
+                <p>Experience the power of Gleam's premium detergent solutions. From detergent powder to dishwash bars, we bring you products that deliver exceptional cleaning performance with care for your fabrics and dishes.</p>
+                <div class="cta-buttons">
+                    <a href="#products" class="btn btn-primary shine">Explore Products</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+            <div class="hero-image scroll-reveal-right">
+                <div class="hero-visual">
+                      <img src="powder.jpeg" alt="Gleam Detergent Products">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Why Choose Gleam?</h2>
+                <p>Trusted by thousands of households for superior cleaning solutions</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card scroll-reveal-scale shine">
+                    <div class="feature-icon">✨</div>
+                    <h3>Superior Cleaning</h3>
+                    <p>Advanced formula penetrates deep to remove even the toughest stains while being gentle on fabrics.</p>
+                </div>
+                <div class="feature-card scroll-reveal-scale shine">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Eco-Friendly</h3>
+                    <p>Biodegradable ingredients that are safe for your family and the environment without compromising on performance.</p>
+                </div>
+                <div class="feature-card scroll-reveal-scale shine">
+                    <div class="feature-icon">💎</div>
+                    <h3>Premium Quality</h3>
+                    <p>Manufactured under strict quality control with the finest ingredients for consistent, reliable results.</p>
+                </div>
+                <div class="feature-card scroll-reveal-scale shine">
+                    <div class="feature-icon">💰</div>
+                    <h3>Great Value</h3>
+                    <p>Concentrated formulas mean you use less product per wash, delivering exceptional value for money.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Our Products</h2>
+                <p>Complete range of cleaning solutions for your home</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card scroll-reveal shine">
+                    <div class="product-image" data-name="POWDER">
+                        <span class="product-badge bounce-animation">Best Seller</span>
+                        <img src="pow.png" alt="Gleam Detergent Powder">
+                    </div>
+                    <div class="product-info">
+                        <h3>Gleam Detergent Powder</h3>
+                        <p>Our flagship detergent powder delivers powerful cleaning action for all your laundry needs. Works effectively in both hot and cold water.</p>
+                        <ul class="product-features">
+                            <li>Removes tough stains effortlessly</li>
+                            <li>Long-lasting fresh fragrance</li>
+                            <li>Suitable for all fabric types</li>
+                            <li>Available in 500g, 1kg, 5kg packs</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary shine">Inquire Now</a>
+                    </div>
+                </div>
+
+                <div class="product-card scroll-reveal shine">
+                    <div class="product-image" data-name="CAKE">
+                        <span class="product-badge">Best Seller</span>
+                        <img src="cake.jpeg" alt="Gleam Detergent Cake">
+                    </div>
+                    <div class="product-info">
+                        <h3>Gleam Detergent Cake</h3>
+                        <p>Traditional detergent cake with enhanced cleaning power. Perfect for hand washing delicate garments and targeted stain treatment.</p>
+                        <ul class="product-features">
+                            <li>Gentle on hands, tough on stains</li>
+                            <li>Economical and long-lasting</li>
+                            <li>Ideal for pre-treating stains</li>
+                            <li>Available in 100g, 200g, 500g bars</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary shine">Inquire Now</a>
+                    </div>
+                </div>
+
+                <div class="product-card scroll-reveal shine">
+                    <div class="product-image" data-name="DISH">
+                        <span class="product-badge">Best Seller</span>
+                        <img src="dishwash.jpeg" alt="Gleam Dishwash Bar">
+                    </div>
+                    <div class="product-info">
+                        <h3>Gleam Dishwash Bar</h3>
+                        <p>Specially formulated dishwash bar that cuts through grease and grime, leaving your dishes sparkling clean and fresh.</p>
+                        <ul class="product-features">
+                            <li>Powerful grease removal</li>
+                            <li>Lemon fresh fragrance</li>
+                            <li>Gentle on hands</li>
+                            <li>Available in 150g, 250g, 500g bars</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary shine">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text scroll-reveal-left">
+                    <h2>About Sankalp Group Of Industries</h2>
+                    <p>Sankalp Group Of Industries is a leading manufacturer of premium cleaning products under the Gleam brand. With decades of experience in the industry, we are committed to delivering products that combine superior cleaning performance with environmental responsibility.</p>
+                    <p>Our state-of-the-art manufacturing facility uses advanced technology and rigorous quality control processes to ensure every product meets the highest standards. We take pride in being a trusted name in households across the region.</p>
+                    <div class="stats">
+                        <div class="stat-item scroll-reveal-scale">
+                            <div class="stat-number" data-target="25">0</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item scroll-reveal-scale">
+                            <div class="stat-number" data-target="50000">0</div>
+                            <div class="stat-label">Happy Customers</div>
+                        </div>
+                        <div class="stat-item scroll-reveal-scale">
+                            <div class="stat-number" data-target="100">0</div>
+                            <div class="stat-label">Quality Assured</div>
+                        </div>
+                        <div class="stat-item scroll-reveal-scale">
+                            <div class="stat-number" data-target="3">0</div>
+                            <div class="stat-label">Product Lines</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual scroll-reveal-right">
+                     <img src="abouts.png" alt="Sankalp Group Of Industries">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Get In Touch</h2>
+                <p>We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info scroll-reveal-left">
+                    <h2>Contact Information</h2>
+                    <p>Reach out to us for product inquiries, bulk orders, or partnership opportunities. Our team is ready to assist you.</p>
+                    <div class="contact-details">
+                        <div class="contact-item shine">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-item-text">
+                                <h4>Address</h4>
+                                <p>Sankalp Group Of Industries<br>Industrial Area, Phase 2<br>City, State - 123456</p>
+                            </div>
+                        </div>
+                        <div class="contact-item shine">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-item-text">
+                                <h4>Email</h4>
+                                <p>info@gleamdetergent.com<br>sales@gleamdetergent.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item shine">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-item-text">
+                                <h4>Phone</h4>
+                                <p>+91 1234567890<br>+91 0987654321</p>
+                            </div>
+                        </div>
+                        <div class="contact-item shine">
+                            <div class="contact-icon">🕒</div>
+                            <div class="contact-item-text">
+                                <h4>Business Hours</h4>
+                                <p>Monday - Saturday: 9:00 AM - 6:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form scroll-reveal-right">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required placeholder="How can we help you?"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn shine">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>GLEAM</h3>
+                <p>Premium detergent products by Sankalp Group Of Industries. Delivering superior cleaning solutions with care for your home and environment.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Products</h3>
+                <a href="#products">Detergent Powder</a>
+                <a href="#products">Detergent Cake</a>
+                <a href="#products">Dishwash Bar</a>
+                <a href="#contact">Bulk Orders</a>
+            </div>
+            <div class="footer-section">
+                <h3>Company</h3>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="#">Careers</a>
+                <a href="#">Quality Policy</a>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <a href="#">FAQs</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Distributor Login</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Gleam - Sankalp Group Of Industries. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll reveal animation observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    
+                    // Counter animation for stats
+                    if (entry.target.classList.contains('stat-item')) {
+                        const numberElement = entry.target.querySelector('.stat-number');
+                        if (numberElement && !numberElement.classList.contains('counted')) {
+                            const target = parseInt(numberElement.getAttribute('data-target'));
+                            animateCounter(numberElement, target);
+                            numberElement.classList.add('counted');
+                        }
+                    }
+                }
+            });
+        }, observerOptions);
+
+        // Observe all scroll reveal elements
+        document.querySelectorAll('.scroll-reveal, .scroll-reveal-left, .scroll-reveal-right, .scroll-reveal-scale').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Counter animation function
+        function animateCounter(element, target) {
+            let current = 0;
+            const increment = target / 50;
+            const duration = 2000;
+            const stepTime = duration / 50;
+            
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = formatNumber(target);
+                    clearInterval(timer);
+                } else {
+                    element.textContent = formatNumber(Math.floor(current));
+                }
+            }, stepTime);
+        }
+
+        // Format number with suffix
+        function formatNumber(num) {
+            if (num >= 1000) {
+                return (num / 1000).toFixed(0) + 'K+';
+            } else if (num === 100) {
+                return num + '%';
+            } else if (num < 10) {
+                return num;
+            } else {
+                return num + '+';
+            }
+        }
+
+        // Form submission handler with animation
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const button = this.querySelector('.submit-btn');
+            const originalText = button.textContent;
+            button.textContent = 'Sending...';
+            button.disabled = true;
+            
+            setTimeout(() => {
+                button.textContent = '✓ Message Sent!';
+                button.style.background = 'linear-gradient(135deg, #4CAF50 0%, #45a049 100%)';
+                
+                setTimeout(() => {
+                    alert('Thank you for your message! We will get back to you soon.');
+                    this.reset();
+                    button.textContent = originalText;
+                    button.disabled = false;
+                    button.style.background = '';
+                }, 1500);
+            }, 1500);
+        });
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header effects on scroll
+        let lastScroll = 0;
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            const currentScroll = window.scrollY;
+            
+            if (currentScroll > 50) {
+                header.style.boxShadow = '0 5px 30px rgba(0, 0, 0, 0.15)';
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+            } else {
+                header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.08)';
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+            }
+            
+            // Parallax effect for hero visual
+            const heroVisual = document.querySelector('.hero-visual');
+            if (heroVisual && currentScroll < window.innerHeight) {
+                const parallaxSpeed = 0.3;
+                heroVisual.style.transform = `translateY(${currentScroll * parallaxSpeed}px)`;
+            }
+            
+            lastScroll = currentScroll;
+        });
+
+        // Input focus animations
+        document.querySelectorAll('.form-group input, .form-group textarea').forEach(input => {
+            input.addEventListener('focus', function() {
+                this.parentElement.style.transform = 'translateY(-2px)';
+            });
+            
+            input.addEventListener('blur', function() {
+                this.parentElement.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Logo animation on page load
+        window.addEventListener('load', function() {
+            const logo = document.querySelector('.logo-main');
+            logo.style.opacity = '0';
+            logo.style.transform = 'translateY(-20px)';
+            
+            setTimeout(() => {
+                logo.style.transition = 'all 0.8s ease-out';
+                logo.style.opacity = '1';
+                logo.style.transform = 'translateY(0)';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
